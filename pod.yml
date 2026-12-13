@@ -1,10 +1,14 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: my-test
+  name: pod-stand
   labels:
-    app: my-test
+    app: os-project
 spec:
   containers:
-  - name: my-test
-    image: marawanomar/my_test:latest
+  - image: marawanomar/my_test:latest
+    name: os-project
+    resources: 
+      limits:
+      	memory: "300Mi"
+      	cpu: "1"
