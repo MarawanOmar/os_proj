@@ -14,8 +14,8 @@ spec:
         app: os-project
     spec:
       containers:
-        - name: os-project
-          image: marawanomar/my_test:latest
+        - name: os-project-container
+          image: marawanomar/os2:latest
           resources:
             limits:
               memory: "300Mi"

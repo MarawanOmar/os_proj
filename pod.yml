@@ -6,8 +6,8 @@ metadata:
     app: os-project
 spec:
   containers:
-  - image: marawanomar/my_test:latest
-    name: os-project
+  - image: marawanomar/os2:latest
+    name: os-project-container
     resources: 
       limits:
       	memory: "300Mi"
